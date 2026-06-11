@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EcoTrack AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<nav>
+
+<div class="logo">
+🌍 EcoTrack AI
+</div>
+
+<button class="theme-btn" onclick="toggleTheme()">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+</nav>
+
+<div class="hero-content">
+
+<h1>
+Track, Analyze & Reduce
+Your Carbon Footprint
+</h1>
+
+<p>
+Build a greener future with AI-powered sustainability insights.
+</p>
+
+<a href="#dashboard">
+<button class="start-btn">
+Get Started
+</button>
+</a>
+
+</div>
+
+</section>
+
+<!-- DASHBOARD -->
+
+<section id="dashboard">
+
+<div class="dashboard">
+
+<!-- LEFT SIDE -->
+
+<div class="calculator-card">
+
+<h2>Carbon Calculator</h2>
+
+<label>🚗 Travel Distance (km)</label>
+<input type="number" id="travel">
+
+<label>⚡ Electricity Usage</label>
+<input type="number" id="electricity">
+
+<label>🍽 Food Preference</label>
+
+<select id="food">
+
+<option value="veg">Vegetarian</option>
+
+<option value="nonveg">Non-Vegetarian</option>
+
+</select>
+
+<label>✈ Flights Per Year</label>
+
+<input type="number" id="flights">
+
+<button onclick="calculateFootprint()">
+🍃 Calculate
+</button>
+
+</div>
+
+<!-- RIGHT SIDE -->
+
+<div class="cards">
+
+<div class="card">
+<h3>🌱 Eco Score</h3>
+<h1 id="score">100</h1>
+</div>
+
+<div class="card">
+<h3>🌳 Trees Needed</h3>
+<h1 id="trees">0</h1>
+</div>
+
+<div class="card">
+<h3>🌍 Carbon Level</h3>
+<h2 id="level">--</h2>
+</div>
+
+<div class="card">
+<h3>🏆 Badge</h3>
+<h2 id="badge">
+Eco Hero
+</h2>
+</div>
+
+</div>
+
+</div>
+
+<!-- RESULT -->
+
+<div class="result-card">
+
+<h2>
+Carbon Footprint Report
+</h2>
+
+<div id="result">
+
+Start calculating to view results.
+
+</div>
+
+</div>
+
+<!-- CHART -->
+
+<div class="chart-card">
+
+<h2>
+Carbon Contribution Analysis
+</h2>
+
+<canvas id="myChart"></canvas>
+
+</div>
+
+<!-- DAILY CHALLENGES -->
+
+<div class="challenge-card">
+
+<h2>
+🌱 Daily Eco Challenges
+</h2>
+
+<ul>
+
+<li>🚶 Walk instead of driving</li>
+
+<li>💡 Turn off unused lights</li>
+
+<li>♻ Recycle waste</li>
+
+<li>🚰 Save water</li>
+
+<li>🛍 Use reusable bags</li>
+
+</ul>
+
+</div>
+
+<!-- AI CARD -->
+
+<div class="ai-card">
+
+<h2>
+🤖 AI Recommendation
+</h2>
+
+<p id="ai">
+
+Calculate your carbon footprint to get personalized suggestions.
+
+</p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
